@@ -1,0 +1,22 @@
+# Keil uVision build & user settings
+**/Objects/
+**/Listings/
+*.uvguix.*
+*.scvd
+*.axf
+*.o
+*.d
+*.crf
+*.dep
+*.lnp
+*.map
+*.htm
+*.build_log.htm
+
+# SolidWorks temporary lock files
+~$*
+
+# Altium temporary files
+History/
+__Previews/
+*.PrjPcbStructure
