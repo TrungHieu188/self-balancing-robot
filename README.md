@@ -64,7 +64,7 @@ Main Loop (5 ms / 200 Hz)
 ### Attitude Estimation (Complementary Filter)
 Pitch angle $\theta$ is computed by fusing accelerometer inclination with bias-compensated gyroscope angular rate (`GX_OFFSET = -1.663918 °/s`, calibrated over 65,535 samples):
 
-$$\theta_{acc} = \operatorname{atan2}(a_y, a_z) \cdot \frac{180}{\pi}$$
+$$\theta_{acc} = \mathrm{atan2}(a_y, a_z) \cdot \frac{180}{\pi}$$
 
 $$\theta_k = \alpha \left(\theta_{k-1} + (\dot{\theta}_{gyro} - b_g)\Delta t\right) + (1 - \alpha)\theta_{acc}, \quad \alpha = 0.98,\ \Delta t = 0.005\text{ s}$$
 
